@@ -1,0 +1,24 @@
+{
+  "name": "pxt-meteoescoles-ks0196",
+  "version": "0.1.0",
+  "description": "Experimental analog dust sensor KS0196 for micro:bit",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "README.md",
+    "README.ca.md",
+    "ks0196.ts",
+    "_locales/ca/pxt-meteoescoles-ks0196-strings.json",
+    "tutorial.md"
+  ],
+  "testFiles": [
+    "test.ts"
+  ],
+  "public": true,
+  "supportedTargets": [
+    "microbit"
+  ],
+  "preferredEditor": "tsprj",
+  "license": "MIT"
+}

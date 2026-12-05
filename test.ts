@@ -1,0 +1,6 @@
+control.assert(meteoescolesDust.estimate(0.9, 0.9) == 0, "baseline")
+control.assert(meteoescolesDust.estimate(0.5, 0.9) == 0, "clamp")
+control.assert(meteoescolesDust.estimate(1.4, 0.9) == 100, "sensitivity")
+control.assert(meteoescolesDust.estimate(2.4, 0.9) == 300, "higher density")
+control.assert(!meteoescolesDust.successful(), "initial state")
+control.assert(meteoescolesDust.density() == -999, "initial invalid")

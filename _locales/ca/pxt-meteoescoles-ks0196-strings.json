@@ -1,0 +1,8 @@
+{
+  "meteoescolesDust|block": "Pols MeteoEscoles KS0196",
+  "meteoescolesDust.read|block": "llegeix sensor de pols KS0196 LED %ledPin OUT %outPin",
+  "meteoescolesDust.successful|block": "lectura de pols correcta?",
+  "meteoescolesDust.density|block": "pols estimada (µg/m³)",
+  "meteoescolesDust.voltage|block": "tensió del sensor de pols (V)",
+  "meteoescolesDust.calibrate|block": "calibra sensor de pols escala %scale V aire net %baseline V"
+}
